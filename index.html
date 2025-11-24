@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZooMarket - Онлайн-зоомагазин с доставкой кормов</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-paw me-2"></i>ZooMarket
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" data-target="home">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-target="about">О нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-target="offers">Предложения</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-target="delivery">Доставка</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="fas fa-shopping-cart"></i> Корзина</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главная страница -->
+    <section id="home" class="section active">
+        <!-- Герой-секция -->
+        <div class="hero-section">
+            <div class="container">
+                <h1 class="display-4 fw-bold mb-4">Качественные корма для ваших питомцев</h1>
+                <p class="lead mb-4">Широкий ассортимент кормов с доставкой на дом для кошек, собак, грызунов и птиц</p>
+                <a href="#" class="btn btn-light btn-lg px-4" data-target="offers">Смотреть каталог</a>
+            </div>
+        </div>
+
+        <!-- Секция преимуществ -->
+        <div class="features-section">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="page-title">Почему выбирают нас</h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h4>Быстрая доставка</h4>
+                            <p>Доставляем заказы в течение 24 часов по городу и 2-3 дней по регионам.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>Гарантия качества</h4>
+                            <p>Все товары проходят строгий контроль качества и имеют сертификаты.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4>Поддержка 24/7</h4>
+                            <p>Наша служба поддержки всегда готова ответить на ваши вопросы.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Секция статистики -->
+        <div class="stats-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="stat-item">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-label">Довольных клиентов</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-item">
+                            <div class="stat-number">120+</div>
+                            <div class="stat-label">Брендов кормов</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-item">
+                            <div class="stat-number">8 лет</div>
+                            <div class="stat-label">На рынке</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Поддержка клиентов</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Секция отзывов -->
+        <div class="testimonials-section">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h2 class="page-title">Отзывы наших клиентов</h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-text">
+                                "Отличный магазин! Быстрая доставка, качественные корма. Мой кот очень разборчив в еде, но корм из этого магазина ест с удовольствием."
+                            </div>
+                            <div class="testimonial-author">- Анна, Москва</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-text">
+                                "Заказываю корм для своей собаки уже больше года. Всегда свежий, доставляют вовремя. Цены ниже, чем в обычных зоомагазинах."
+                            </div>
+                            <div class="testimonial-author">- Дмитрий, Санкт-Петербург</div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <div class="testimonial-text">
+                                "Очень удобный сервис! Теперь не нужно таскать тяжелые пакеты с кормом - все привозят прямо домой. Рекомендую всем владельцам животных."
+                            </div>
+                            <div class="testimonial-author">- Ольга, Екатеринбург</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "О нас" -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="page-title">О нашей компании</h2>
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <p class="lead">ZooMarket - это современный онлайн-зоомагазин, специализирующийся на доставке качественных кормов для домашних животных по всей стране.</p>
+                    <p>Мы работаем на рынке с 2015 года и за это время заслужили доверие тысяч клиентов. Наша миссия - обеспечить ваших питомцев сбалансированным питанием, которое способствует их здоровью и долголетию.</p>
+                    <p>Мы тщательно отбираем поставщиков и предлагаем только проверенные бренды кормов, которые соответствуют международным стандартам качества.</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://imgs.yagla.ru/blog/3962/gruppa-ludei-razrabatyvaet-biznes-plan-v-ofise-1747662707.jpg" class="img-fluid rounded" alt="Наша команда">
+                </div>
+            </div>
+            
+            <h3 class="mb-4">Наши услуги</h3>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h4>Быстрая доставка</h4>
+                        <p>Доставляем заказы в течение 24 часов по городу и 2-3 дней по регионам.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <h4>Консультации ветеринаров</h4>
+                        <p>Бесплатные консультации по подбору корма с нашими специалистами.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center p-4">
+                        <div class="service-icon">
+                            <i class="fas fa-percent"></i>
+                        </div>
+                        <h4>Программа лояльности</h4>
+                        <p>Накопительные скидки и специальные предложения для постоянных клиентов.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Предложения" -->
+    <section id="offers" class="section">
+        <div class="container">
+            <h2 class="page-title">Наши предложения</h2>
+            
+            <div class="filter-section">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="Поиск корма...">
+                            <button class="btn btn-primary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <select class="form-select">
+                            <option selected>Фильтр по типу животного</option>
+                            <option>Кошки</option>
+                            <option>Собаки</option>
+                            <option>Грызуны</option>
+                            <option>Птицы</option>
+                            <option>Рыбы</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3 mb-3">
+                        <select class="form-select" id="sortSelect">
+                            <option selected>Сортировка по цене</option>
+                            <option value="asc">По возрастанию</option>
+                            <option value="desc">По убыванию</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row" id="productsContainer">
+                <!-- Продукты будут загружены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Доставка" -->
+    <section id="delivery" class="section">
+        <div class="container">
+            <h2 class="page-title">Условия доставки</h2>
+            
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h3 class="mb-4">Как мы доставляем</h3>
+                    <p>Мы понимаем, как важно своевременно получать корм для ваших питомцев, поэтому разработали гибкую и надежную систему доставки.</p>
+                    <p>Все заказы тщательно упаковываются для сохранности продукции во время транспортировки. Мы сотрудничаем с проверенными транспортными компаниями и курьерскими службами.</p>
+                    <div class="mt-4">
+                        <h4>Бесплатная доставка</h4>
+                        <p>При заказе от 3000 рублей доставка по городу бесплатная. Для регионов - бесплатная доставка при заказе от 5000 рублей.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://animal-doc.ru/upload/iblock/99d/99d3bcd486e763d5412dc718a6a73bb0.jpg" class="img-fluid rounded" alt="Доставка кормов">
+                </div>
+            </div>
+            
+            <h3 class="text-center mb-5">Процесс оформления заказа</h3>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="delivery-step">
+                        <div class="step-number">1</div>
+                        <h4>Выбор товаров</h4>
+                        <p>Добавьте нужные товары в корзину и перейдите к оформлению заказа</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="delivery-step">
+                        <div class="step-number">2</div>
+                        <h4>Оформление</h4>
+                        <p>Заполните форму с вашими контактными данными и адресом доставки</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="delivery-step">
+                        <div class="step-number">3</div>
+                        <h4>Подтверждение</h4>
+                        <p>Наш менеджер свяжется с вами для подтверждения заказа</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="delivery-step">
+                        <div class="step-number">4</div>
+                        <h4>Доставка</h4>
+                        <p>Получите заказ в удобное для вас время и оплатите его</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h3 class="text-center mb-4">Зоны и сроки доставки</h3>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="delivery-zone">
+                                <h5>Астрахань (центр)</h5>
+                                <p><strong>Срок:</strong> 1-2 дня</p>
+                                <p><strong>Стоимость:</strong> 200 руб. (бесплатно от 3000 руб.)</p>
+                                <p><strong>Время доставки:</strong> 9:00 - 21:00</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="delivery-zone">
+                                <h5>Астраханская область</h5>
+                                <p><strong>Срок:</strong> 2-3 дня</p>
+                                <p><strong>Стоимость:</strong> 300 руб. (бесплатно от 5000 руб.)</p>
+                                <p><strong>Время доставки:</strong> 10:00 - 18:00</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="delivery-zone">
+                                <h5>Другие регионы России</h5>
+                                <p><strong>Срок:</strong> 3-7 дней</p>
+                                <p><strong>Стоимость:</strong> рассчитывается индивидуально</p>
+                                <p><strong>Время доставки:</strong> по согласованию</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h3 class="text-center mb-4">Способы доставки</h3>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="delivery-option">
+                                <div class="delivery-icon">
+                                    <i class="fas fa-truck"></i>
+                                </div>
+                                <h4>Курьерская доставка</h4>
+                                <p>Доставка прямо к вашей двери в удобное время. Оплата при получении.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="delivery-option">
+                                <div class="delivery-icon">
+                                    <i class="fas fa-shipping-fast"></i>
+                                </div>
+                                <h4>Экспресс-доставка</h4>
+                                <p>Срочная доставка в течение 4 часов. Дополнительная плата 500 руб.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="delivery-option">
+                                <div class="delivery-icon">
+                                    <i class="fas fa-store"></i>
+                                </div>
+                                <h4>Самовывоз</h4>
+                                <p>Заберите заказ самостоятельно из нашего магазина в центре Астрахани.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="card p-4">
+                        <h4 class="text-center mb-3">Остались вопросы по доставке?</h4>
+                        <p class="text-center">Наши менеджеры всегда готовы помочь и ответить на все ваши вопросы.</p>
+                        <div class="text-center mt-3">
+                            <a href="tel:+74951234567" class="btn btn-primary me-3"><i class="fas fa-phone me-2"></i>+7 (495) 123-45-67</a>
+                            <a href="mailto:info@zoomarket.ru" class="btn btn-outline-primary"><i class="fas fa-envelope me-2"></i>info@zoomarket.ru</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4><i class="fas fa-paw me-2"></i>ZooMarket</h4>
+                    <p>Качественные корма для ваших питомцев с доставкой на дом.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Быстрые ссылки</h5>
+                    <div class="footer-links">
+                        <a href="#" data-target="home">Главная</a>
+                        <a href="#" data-target="about">О нас</a>
+                        <a href="#" data-target="offers">Предложения</a>
+                        <a href="#" data-target="delivery">Доставка</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Мы в соцсетях</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 ZooMarket. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
